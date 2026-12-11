@@ -1,0 +1,14 @@
+REPORTE ETL - CowFarm
+Registros de entrada: 500 | Columnas: 50
+Duplicados eliminados: 5
+Columnas de texto normalizadas: 16
+Columnas booleanas convertidas a 0/1: certificacion_organica, devolucion, es_cliente_recurrente
+Fechas convertidas a ISO 8601: 5 columnas
+Fuera de rango en humedad_relativa_pct: 6
+Fuera de rango en stock_disponible: 5
+Fuera de rango en calificacion_producto: 4
+Fuera de rango en descuento_pct: 3
+Nulos numéricos imputados con mediana por categoría: 105
+Nulos de texto reemplazados por 'Desconocido': 30
+Registros de salida: 495 | Columnas: 51
+Nulos restantes: 0

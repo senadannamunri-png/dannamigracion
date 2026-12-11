@@ -1,0 +1,16 @@
+# Entorno virtual y caché de Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Credenciales: NUNCA subir el .env real
+.env
+
+# Respaldos binarios pesados (los .sql y .json sí se suben como evidencia)
+backups/**/*.archive.gz
+
+# Sistema / editor
+.vscode/
+.DS_Store
+Thumbs.db
