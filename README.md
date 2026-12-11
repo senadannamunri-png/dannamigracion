@@ -106,3 +106,4 @@ Toma capturas de cada salida: son tu evidencia para el informe.
 
 Python · Pandas · SQLAlchemy · PyMySQL · PyMongo · MySQL/MariaDB (XAMPP) · MongoDB · PowerShell
 # cowfarm_datos
+# migracion-y-copias
