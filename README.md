@@ -105,3 +105,4 @@ Toma capturas de cada salida: son tu evidencia para el informe.
 ## Tecnologías
 
 Python · Pandas · SQLAlchemy · PyMySQL · PyMongo · MySQL/MariaDB (XAMPP) · MongoDB · PowerShell
+# cowfarm_datos
