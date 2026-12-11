@@ -178,14 +178,15 @@ Los respaldos completos se automatizan con `backups/respaldo.ps1`, que además c
 
 ## 6. Enlaces del proyecto
 
-Repositorio: `https://github.com/TU-USUARIO/cowfarm-datos`
+Repositorio: https://github.com/senadannamunri-png/dannamigracion
 
-- Dataset limpio: `data/clean/cowfarm_clean.csv`
-- Pipeline ETL: `scripts/etl_pipeline.py`
-- Esquema relacional: `sql/schema.sql`
-- Dump MySQL: `backups/mysql/`
-- Export MongoDB (JSON): `backups/mongodb/`
-- Scripts de respaldo: `backups/respaldo.ps1`, `backups/restaurar_prueba.ps1`
+- Dataset original: https://github.com/senadannamunri-png/dannamigracion/blob/main/data/raw/cowfarm_raw.csv
+- Dataset limpio: https://github.com/senadannamunri-png/dannamigracion/blob/main/data/clean/cowfarm_clean.csv
+- Pipeline ETL: https://github.com/senadannamunri-png/dannamigracion/blob/main/scripts/etl_pipeline.py
+- Esquema relacional: https://github.com/senadannamunri-png/dannamigracion/blob/main/sql/schema.sql
+- Respaldos MySQL: https://github.com/senadannamunri-png/dannamigracion/tree/main/backups/mysql
+- Respaldos MongoDB: https://github.com/senadannamunri-png/dannamigracion/tree/main/backups/mongodb
+- Scripts de respaldo: https://github.com/senadannamunri-png/dannamigracion/tree/main/backups
 
 ---
 
